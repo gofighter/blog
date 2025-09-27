@@ -1,0 +1,43 @@
+= Mermaid 다이어그램 예제
+:author: Grok
+:date: 2025-09-26
+:diagram-output-dir: diagrams
+
+== 순서도
+간단한 프로세스 흐름을 보여주는 순서도입니다.
+
+[mermaid, flowchart, svg]
+....
+graph TD;
+    A[시작] --> B{결정};
+    B -->|예| C[작업 수행];
+    B -->|아니오| D[종료];
+    C --> D;
+....
+
+== Gantt 차트
+프로젝트 일정을 나타내는 Gantt 차트입니다.
+
+[mermaid, gantt-chart, svg]
+....
+gantt
+    title 프로젝트 타임라인
+    dateFormat  YYYY-MM-DD
+    section 계획
+    요구사항 분석 :done, des1, 2025-01-01, 2025-01-10
+    설계 :active, des2, 2025-01-11, 10d
+    개발 :des3, after des2, 15d
+    테스트 :des4, after des3, 7d
+....
+
+== 파이 차트
+데이터 분포를 보여주는 파이 차트입니다.
+
+[mermaid, pie-chart, svg]
+....
+pie title 매출 분포
+    "북미" : 40
+    "유럽" : 30
+    "아시아" : 20
+    "기타" : 10
+....
